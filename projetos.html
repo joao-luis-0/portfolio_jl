@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Luís - Projetos | Portfólio</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header com Navegação (comum a todas as páginas) -->
+    <header class="header">
+        <nav class="nav">
+            <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="curriculo.html">Currículo</a></li>
+                <li><a href="projetos.html" class="active">Projetos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal: Projetos -->
+    <main class="main-projetos">
+        <div class="container">
+
+            <!-- Título da Página -->
+            <section class="intro-section">
+                <h1>Projetos</h1>
+                <p>Aqui estão alguns dos meus projetos principais, demonstrando minhas habilidades em desenvolvimento de
+                    software e tecnologias relacionadas.</p>
+            </section>
+
+            <!-- Seção de Projetos -->
+            <section class="projetos-section">
+                <h2>Meus Projetos</h2>
+
+                <div style="margin-bottom:20px;">
+                    <label for="filtro">Filtrar projetos:</label>
+                    <select id="filtro" onchange="filtrarProjetos()">
+                        <option value="todos">Todos</option>
+                        <option value="tecnico">Técnico</option>
+                        <option value="graduacao">Graduação</option>
+                    </select>
+                </div>
+
+                <!-- JS irá preencher aqui com os projetos do banco -->
+                <div class="projetos-grid" id="listaProjetos"></div>
+
+            </section>
+
+            <!-- Área do Administrador -->
+            <section id="admin-area" style="margin-top:40px;">
+
+                <button onclick="acessarAdmin()">Área do administrador</button>
+
+                <div id="form-admin" style="display:none; margin-top:20px;">
+
+                    <h3>Adicionar novo projeto</h3>
+
+                    <input type="text" id="tituloProjeto" placeholder="Título do projeto"><br><br>
+
+                    <textarea id="descricaoProjeto" placeholder="Descrição"></textarea><br><br>
+
+                    <input type="text" id="tecnologiasProjeto" placeholder="Tecnologias"></textarea><br><br>
+
+                    <input type="text" id="linkProjeto" placeholder="Link GitHub"><br><br>
+
+                    <select id="categoriaProjeto">
+                        <option value="tecnico">Técnico</option>
+                        <option value="graduacao">Graduação</option>
+                    </select>
+
+                    <br><br>
+
+                    <button onclick="adicionarProjeto()">Adicionar Projeto</button>
+
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 João Luís. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
