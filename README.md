@@ -9,9 +9,6 @@ Site de portfólio pessoal com integração entre front-end e back-end, utilizan
 - HTML, CSS e JavaScript
 - Node.js + Fastify
 - MySQL
-- mysql2
-- dotenv
-
 ---
 
 ## Como rodar o projeto
